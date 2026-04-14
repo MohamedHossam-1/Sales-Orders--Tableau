@@ -18,11 +18,11 @@ Market Segmentation: A donut chart showing the split between Wholesale (57%) and
 Cost Distribution: A Treemap highlighting high-cost items like the RWW-75 Robot.
 
 🛠️ Tech Stack
-Data Visualization: Tableau / Power BI
+Data Visualization: Tableau 
 
 Mapping: Mapbox Integration
 
-Data Source: Excel / CSV / SQL
+Data Source: Excel / CSV 
 
 💡 Key Insights
 Top Market: Morocco leads in both total cost and quantity among the mapped regions.
